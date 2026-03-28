@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Putri Balqis</title>
+  <style>
+    body {font-family: Arial; text-align:center; background:#f8fafc;}
+    nav {background:#1e293b; color:white; padding:15px;}
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Putri Balqis</h2>
+</nav>
+
+<h1>About Me</h1>
+<p>Saya siswa MAN 1 Banda Aceh</p>
+<p>Hobi: Belajar & Main Basket</p>
+<p>Email: pb2222010@gmail.com</p>
+
+</body>
+</html>
