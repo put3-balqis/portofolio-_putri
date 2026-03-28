@@ -1,23 +1,84 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <title>Putri Balqis</title>
-  <style>
-    body {font-family: Arial; text-align:center; background:#f8fafc;}
-    nav {background:#1e293b; color:white; padding:15px;}
-  </style>
-</head>
 
-<body>
+export default function App() {
+  return (
+    <div style={{fontFamily: "Poppins, sans-serif", background:"#f8fafc"}}>
 
-<nav>
-  <h2>Putri Balqis</h2>
-</nav>
+      {/* Navbar */}
+      <nav style={{
+        display:"flex",
+        justifyContent:"space-between",
+        padding:"15px 30px",
+        background:"#1e293b",
+        color:"white",
+        position:"sticky",
+        top:0
+      }}>
+        <h2>Putri Balqis</h2>
+        <div>
+          <a href="#about" style={{margin:"10px", color:"white"}}>About</a>
+          <a href="#project" style={{margin:"10px", color:"white"}}>Project</a>
+          <a href="#contact" style={{margin:"10px", color:"white"}}>Contact</a>
+        </div>
+      </nav>
 
-<h1>About Me</h1>
-<p>Saya siswa MAN 1 Banda Aceh</p>
-<p>Hobi: Belajar & Main Basket</p>
-<p>Email: pb2222010@gmail.com</p>
+      {/* Hero */}
+      <section style={{textAlign:"center", padding:"60px"}}>
+        <img 
+          src="https://i.pinimg.com/564x/8f/0c/2e/8f0c2e0dce8c8b8bdf0f5c9dcbf1c9b2.jpg"
+          alt="avatar"
+          style={{
+            width:"150px",
+            borderRadius:"50%",
+            boxShadow:"0 4px 10px rgba(0,0,0,0.2)"
+          }}
+        />
+        <h1>Hi, I'm Putri Balqis 👋</h1>
+        <p>Siswa MAN 1 Banda Aceh</p>
+      </section>
 
-</body>
-</html>
+      {/* About */}
+      <section id="about" style={{padding:"40px"}}>
+        <h2>About Me</h2>
+        <p>
+          Saya adalah siswa MAN 1 Banda Aceh yang sedang belajar coding 
+          menggunakan React JS. Saya masih pemula, tetapi saya ingin terus 
+          mencoba dan berkembang menjadi lebih baik.
+        </p>
+
+        <h3>Hobi</h3>
+        <ul>
+          <li>Belajar coding</li>
+          <li>Main basket</li>
+        </ul>
+      </section>
+
+      {/* Project */}
+      <section id="project" style={{padding:"40px", background:"#e2e8f0"}}>
+        <h2>Project</h2>
+        <p>Belum ada project, masih dalam tahap belajar 🙌</p>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" style={{padding:"40px"}}>
+        <h2>Contact</h2>
+        <p>
+          Email:
+          <a href="mailto:pb2222010@gmail.com" style={{marginLeft:"5px"}}>
+            pb2222010@gmail.com
+          </a>
+        </p>
+      </section>
+
+      {/* Footer */}
+      <footer style={{
+        textAlign:"center",
+        padding:"20px",
+        background:"#1e293b",
+        color:"white"
+      }}>
+        <p>© 2026 Putri Balqis</p>
+      </footer>
+
+    </div>
+  );
+}
